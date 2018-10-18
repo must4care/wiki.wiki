@@ -8,7 +8,7 @@ For example, exercise three times per week, eat 5+ fruit and vegetables each day
 This tip is all about making sure you know exactly what you need to do to achieve what you goals.
 
 2. Accountability 
-Whenever we start a new habit or routine, it can take a push to get started. I dislike using the words willpower and motivation because they are such fickle emotions that can fluctuate on a day to day basis. We don't need willpower to brush our teeth each morning, nor should we for doing healthy habits!
+Whenever we start a new habit or routine, it can take a push to get started. I dislike using the words willpower and motivation because they are such fickle emotions that can fluctuate on a day to day basis. We don't need willpower to brush our [white spots on teeth](http://must4care.com/get-rid-white-spots-teeth/) each morning, nor should we for doing healthy habits!
 
 It's important to clarify your goals first with a plan of action and then get into it. I recommended seeking a professional to help you formulate a plan of action and keep you accountable. This really helps, especially until habit takes over.
 
